@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.holbankriverlodge.com
+
+# Sitemaps
+Sitemap: https://www.holbankriverlodge.com/sitemap.xml

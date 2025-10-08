@@ -1,0 +1,108 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/404",
+      "regex": "^/404(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/404(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/fishing",
+      "regex": "^/fishing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/fishing(?:/)?$"
+    },
+    {
+      "page": "/guesthouse",
+      "regex": "^/guesthouse(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/guesthouse(?:/)?$"
+    },
+    {
+      "page": "/hunting",
+      "regex": "^/hunting(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/hunting(?:/)?$"
+    },
+    {
+      "page": "/weddings",
+      "regex": "^/weddings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/weddings(?:/)?$"
+    }
+  ],
+  "dataRoutes": [
+    {
+      "page": "/",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/index\\.json$"
+    },
+    {
+      "page": "/contact",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/contact\\.json$"
+    },
+    {
+      "page": "/fishing",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/fishing\\.json$"
+    },
+    {
+      "page": "/guesthouse",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/guesthouse\\.json$"
+    },
+    {
+      "page": "/hunting",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/hunting\\.json$"
+    },
+    {
+      "page": "/weddings",
+      "dataRouteRegex": "^/_next/data/_apSBmNHPrRsHK7anmrMO/weddings\\.json$"
+    }
+  ],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
